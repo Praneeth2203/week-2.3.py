@@ -1,0 +1,6 @@
+ch1 = input("enter a character: ")
+ch2 = input("enter another character: ")
+ch3 = input("enter another character: ")
+print("ASCII value of character1= ", ord(ch1))
+print("ASCII value of character2= ", ord(ch2))
+print("ASCII value of character3= ", ord(ch3))
